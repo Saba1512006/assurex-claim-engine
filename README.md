@@ -3,6 +3,9 @@
 **Warranty claims decided by two independent models and a warranty rule engine you can read.**
 *NextWave AI & ML — Aptech Limited*
 
+**Live:** [assurex.pythonanywhere.com](https://assurex.pythonanywhere.com)  
+**Project with pictures:** [sabasolves.com/projects/assurex-claim-engine](https://sabasolves.com/projects/assurex-claim-engine/)
+
 Customers and service centers submit warranty claims with receipts and photos. A **Python classification
 model** scores the structured claim record, a **Google Teachable Machine** image model scores a visual
 **Claim Summary Card** of the same claim, a configurable **rule engine** checks the category's warranty
